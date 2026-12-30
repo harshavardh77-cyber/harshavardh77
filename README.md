@@ -2,7 +2,7 @@ HARSHA VARDHAN REDDY KALLU
 Cybersecurity | Computer Science | Secure Systems
 Technology is built on trust. Security is what makes that trust possible
 I explore the intersection of computer systems, cybersecurity and digital privacy — with a focus on understanding vulnerabilities, analysing networks and building security-oriented solutions.
-01 / CORE INTERESTS
+
 - Cybersecurity & Information Security
 - Network Analysis & Security
 - Web Application Security
