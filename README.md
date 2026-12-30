@@ -8,13 +8,13 @@ I explore the intersection of computer systems, cybersecurity and digital privac
 - Web Application Security
 - Cryptography & Data Protection
 - Privacy-Centric Computing
-02 / TECHNICAL FOUNDATION
+TECHNICAL FOUNDATION
 - Languages: C, Python, Java
 - Web: HTML
 - Systems: Linux
 - Networking: Computer Networking, Network Analysis
 - Security: Cryptographic Concepts, Network Security
-03 / SELECTED PROJECTS
+PROJECTS
 - Network Packet Sniffer — Network traffic capture and analysis.
 - Crypto Box — Implementation of 15 cryptographic algorithms, including AES, RSA and Blowfish.
 - ANONYMIZED — Privacy-centric data security using encryption and identity anonymization methods.
